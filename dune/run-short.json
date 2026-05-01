@@ -38,7 +38,7 @@
     "model": {
       "geometry": "geometry/dune-celeritas-rice.gdml"
     },
-    "output_file": "out.json",
+    "output_file": "out-short.json",
     "seed": 12345,
     "timers": {
       "action": true
